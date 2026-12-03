@@ -1,0 +1,131 @@
+{
+ "fork_naive_3": {
+  "states": 14,
+  "deadlock_states": 1,
+  "trace_len": 4,
+  "trace": [
+   [
+    1,
+    1,
+    1
+   ]
+  ]
+ },
+ "fork_hier_3": {
+  "states": 12,
+  "deadlock_states": 0,
+  "trace_len": 0,
+  "trace": []
+ },
+ "fork_naive_4": {
+  "states": 34,
+  "deadlock_states": 1,
+  "trace_len": 5,
+  "trace": [
+   [
+    1,
+    1,
+    1,
+    1
+   ]
+  ]
+ },
+ "fork_hier_4": {
+  "states": 29,
+  "deadlock_states": 0,
+  "trace_len": 0,
+  "trace": []
+ },
+ "fork_naive_5": {
+  "states": 82,
+  "deadlock_states": 1,
+  "trace_len": 6,
+  "trace": [
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ]
+ },
+ "fork_hier_5": {
+  "states": 70,
+  "deadlock_states": 0,
+  "trace_len": 0,
+  "trace": []
+ },
+ "arb_Atomic greedy_3": {
+  "states": 20,
+  "transitions": 36,
+  "deadlocks": 0,
+  "mutex_violations": 0,
+  "max_overtake_p0": 1,
+  "cap": 8
+ },
+ "arb_Atomic greedy_4": {
+  "states": 103,
+  "transitions": 256,
+  "deadlocks": 0,
+  "mutex_violations": 0,
+  "max_overtake_p0": 9,
+  "cap": 8
+ },
+ "arb_Atomic greedy_5": {
+  "states": 338,
+  "transitions": 991,
+  "deadlocks": 0,
+  "mutex_violations": 0,
+  "max_overtake_p0": 9,
+  "cap": 8
+ },
+ "arb_Conflict-aware FIFO_3": {
+  "states": 20,
+  "transitions": 36,
+  "deadlocks": 0,
+  "mutex_violations": 0,
+  "max_overtake_p0": 1,
+  "cap": 8
+ },
+ "arb_Conflict-aware FIFO_4": {
+  "states": 77,
+  "transitions": 161,
+  "deadlocks": 0,
+  "mutex_violations": 0,
+  "max_overtake_p0": 2,
+  "cap": 8
+ },
+ "arb_Conflict-aware FIFO_5": {
+  "states": 298,
+  "transitions": 713,
+  "deadlocks": 0,
+  "mutex_violations": 0,
+  "max_overtake_p0": 2,
+  "cap": 8
+ },
+ "arb_MLFQ-DP (K=2, allot=1 meal)_3": {
+  "states": 144,
+  "transitions": 388,
+  "deadlocks": 0,
+  "mutex_violations": 0,
+  "max_overtake_p0": 1,
+  "cap": 8
+ },
+ "arb_MLFQ-DP (K=2, allot=1 meal)_4": {
+  "states": 1016,
+  "transitions": 3123,
+  "deadlocks": 0,
+  "mutex_violations": 0,
+  "max_overtake_p0": 2,
+  "cap": 8
+ },
+ "arb_MLFQ-DP (K=2, allot=1 meal)_5": {
+  "states": 7589,
+  "transitions": 25955,
+  "deadlocks": 0,
+  "mutex_violations": 0,
+  "max_overtake_p0": 2,
+  "cap": 8
+ }
+}

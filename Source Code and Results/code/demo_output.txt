@@ -1,0 +1,19 @@
+CFS demo: weights [1024, 1024, 335]
+  A (nice 0)  cpu= 1031 ticks  share= 43.0%  ideal= 43.0%  final vruntime=  1031.0
+  B (nice 0)  cpu= 1030 ticks  share= 42.9%  ideal= 43.0%  final vruntime=  1030.0
+  C (nice 5)  cpu=  339 ticks  share= 14.1%  ideal= 14.1%  final vruntime=  1036.2
+  first 10 dispatches (start, end, thread, vruntime at start):
+    t=   0-  10  A (nice 0)  vr_start=    0.0
+    t=  10-  20  B (nice 0)  vr_start=    0.0
+    t=  20-  23  C (nice 5)  vr_start=    0.0
+    t=  23-  26  C (nice 5)  vr_start=    9.2
+    t=  26-  36  A (nice 0)  vr_start=   10.0
+    t=  36-  46  B (nice 0)  vr_start=   10.0
+    t=  46-  49  C (nice 5)  vr_start=   18.3
+    t=  49-  59  A (nice 0)  vr_start=   20.0
+    t=  59-  69  B (nice 0)  vr_start=   20.0
+    t=  69-  72  C (nice 5)  vr_start=   27.5
+FIFO       interactive job never re-scheduled after its first burst (starved); cpu split=[3, 7997, 0]
+RR (q=8)   interactive wake->run latency: mean=  16.0 worst=  16 ticks (1 tick = 0.25 ms)  bursts served=135  cpu split=[408, 3800, 3792]
+MLFQ       interactive wake->run latency: mean=   0.9 worst=  32 ticks (1 tick = 0.25 ms)  bursts served=182  cpu split=[549, 3384, 4067]
+CFS        interactive wake->run latency: mean=   0.0 worst=   0 ticks (1 tick = 0.25 ms)  bursts served=186  cpu split=[560, 3720, 3720]

@@ -1,0 +1,15 @@
+fork-level naive N=3: states=  14 deadlock_states=1  shortest trace length=4
+fork-level hier  N=3: states=  12 deadlock_states=0  shortest trace length=0
+fork-level naive N=4: states=  34 deadlock_states=1  shortest trace length=5
+fork-level hier  N=4: states=  29 deadlock_states=0  shortest trace length=0
+fork-level naive N=5: states=  82 deadlock_states=1  shortest trace length=6
+fork-level hier  N=5: states=  70 deadlock_states=0  shortest trace length=0
+Atomic greedy                  N=3: {'states': 20, 'transitions': 36, 'deadlocks': 0, 'mutex_violations': 0, 'max_overtake_p0': 1, 'cap': 8}
+Atomic greedy                  N=4: {'states': 103, 'transitions': 256, 'deadlocks': 0, 'mutex_violations': 0, 'max_overtake_p0': 9, 'cap': 8}
+Atomic greedy                  N=5: {'states': 338, 'transitions': 991, 'deadlocks': 0, 'mutex_violations': 0, 'max_overtake_p0': 9, 'cap': 8}
+Conflict-aware FIFO            N=3: {'states': 20, 'transitions': 36, 'deadlocks': 0, 'mutex_violations': 0, 'max_overtake_p0': 1, 'cap': 8}
+Conflict-aware FIFO            N=4: {'states': 77, 'transitions': 161, 'deadlocks': 0, 'mutex_violations': 0, 'max_overtake_p0': 2, 'cap': 8}
+Conflict-aware FIFO            N=5: {'states': 298, 'transitions': 713, 'deadlocks': 0, 'mutex_violations': 0, 'max_overtake_p0': 2, 'cap': 8}
+MLFQ-DP (K=2, allot=1 meal)    N=3: {'states': 144, 'transitions': 388, 'deadlocks': 0, 'mutex_violations': 0, 'max_overtake_p0': 1, 'cap': 8}
+MLFQ-DP (K=2, allot=1 meal)    N=4: {'states': 1016, 'transitions': 3123, 'deadlocks': 0, 'mutex_violations': 0, 'max_overtake_p0': 2, 'cap': 8}
+MLFQ-DP (K=2, allot=1 meal)    N=5: {'states': 7589, 'transitions': 25955, 'deadlocks': 0, 'mutex_violations': 0, 'max_overtake_p0': 2, 'cap': 8}
